@@ -1,0 +1,54 @@
+<!--- this will also serve as the product listing page for hardware related products-->
+
+<!DOCTYPE html>
+<html lang="en">
+    <head>
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <title>Hardware Stores</title>
+        <link rel="stylesheet" href="styles.css">
+    </head>
+
+    <body>
+        <header>
+            <nav>
+                <h1> Fundi Market </h1>
+                <div id="user-greeting"> Welcome, Guests </div>
+            </nav>
+        </header>
+
+        <main class="container">
+            <section class="filters">
+                <input type="text" id="search-bar" placeholder="Search for tools (e.g., Hammers, Drills, etc.)">
+                <select id="categoryFilter">
+                    <option value="">All Categories</option>
+                    <option value="hand-tools">Hand Tools</option>
+                    <option value="power-tools">Power Tools</option>
+                    <option value="gardening-tools">Gardening Tools</option>
+                    <option value="safety-equipment">Safety Equipment</option>
+                </select>
+            </section>
+
+            <div id="productGrid" class="product-grid">
+                <!-- Product cards will be dynamically inserted here -->    
+            </div>
+
+            <section class="auth-box">
+                <h1> Register to order </h1>
+                <form id="regForm">
+                    <input type="text" id="username" placeholder="Username" required>
+                    <input type="email" id="email" placeholder="Email" required>
+                    <label> By registering, you agree to our Terms of Service and <a href="#">Privacy Policy</a>(DPA 2019)</label>
+                    <input type="password" id="password" placeholder="Password" required>
+                    <button type="submit"> Join Fundi Market </button>
+                </form>
+            </section>
+        </main>
+
+      <script src="script.js"></script>
+
+
+    </body>
+
+
+</html>
